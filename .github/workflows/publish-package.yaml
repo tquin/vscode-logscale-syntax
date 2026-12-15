@@ -35,7 +35,7 @@ jobs:
         name: You forgot to update package.json's version!
         run: exit 1
 
-      - run: npm install
+      - run: yarn install --frozen-lockfile
 
       - name: Publish to Visual Studio Marketplace
         run: npm run deploy
