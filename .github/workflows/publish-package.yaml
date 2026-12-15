@@ -10,7 +10,7 @@ on:
 
 jobs:
   test:
-    uses: ./.github/workflows/build-test.yml
+    uses: ./.github/workflows/build-test.yaml
 
   deploy:
     needs: test
